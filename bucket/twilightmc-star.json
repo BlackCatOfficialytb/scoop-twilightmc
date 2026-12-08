@@ -1,0 +1,34 @@
+{
+  "version": "0.8.0b5",
+  "description": "Ultra-fast, zero-bloat Rust + Tauri v2 Minecraft launcher & client (Star Beta)",
+  "homepage": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS",
+  "license": "AGPL-3.0-or-later",
+  "notes": "Unsigned binary. If Windows SmartScreen prompts on first run, click 'More info' -> 'Run anyway'.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0b5/twilight-v0.8.0b5-windows-msvc-x86_64.zip",
+      "hash": "<SHA256_CỦA_FILE_ZIP_TRÊN_TỪ_CHECKSUMS.SHA256>"
+    }
+  },
+  "bin": [
+    "twilight-ui.exe",
+    ["twilight.exe", "twilight"]
+  ],
+  "shortcuts": [
+    [
+      "twilight-ui.exe",
+      "TwilightMC Star"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS",
+    "regex": "releases/tag/v([\\d.]+b\\d+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v$version/twilight-v$version-windows-msvc-x86_64.zip"
+      }
+    }
+  }
+}
