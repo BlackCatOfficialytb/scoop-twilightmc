@@ -1,13 +1,13 @@
 {
-    "version": "0.1.0pre2",
+    "version": "0.1.0rc1",
     "description": "Ultra-fast, zero-bloat Rust + Tauri v2 Minecraft launcher & client (Star Beta)",
     "homepage": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS",
     "license": "AGPL-3.0-or-later",
     "notes": "Unsigned binary. If Windows SmartScreen prompts on first run, click 'More info' -> 'Run anyway'.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.1.0pre2/twilight-v0.8.0pre2-windows-msvc-x86_64.zip",
-            "hash": "ba9eefa0c0595fbc7c33de95b1f2fa3b040aa540a8b29bb88872f48a492fe300"
+            "url": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.1.0rc1/twilight-v0.1.0rc1-windows-msvc-x86_64.zip",
+            "hash": "9f4b13ba3ccd090fe36bf81829c3a452a2d36d770bdd37e8d69c2db988a985d7"
         }
     },
     "bin": [
@@ -25,7 +25,7 @@
     ],
     "checkver": {
         "github": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS",
-        "regex": "releases/tag/v([0-9]+\\.[0-9]+\\.[0-9]+(?:b[0-9]+(?:\\.[0-9]+)?|pre[0-9]+(?:\\.[0-9]+)?))"
+        "regex": "releases/tag/v([0-9]+\\.[0-9]+\\.[0-9]+(?:b[0-9]+(?:\\.[0-9]+)?|pre[0-9]+(?:\\.[0-9]+)?|rc[0-9]+(?:\\.[0-9]+)?))"
     },
     "autoupdate": {
         "architecture": {
