@@ -1,9 +1,9 @@
 {
-    "version": "0.1.2",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.1.2/twilight-v0.1.2-windows-msvc-x86_64.zip",
-            "hash": "ab2086b0de73121936cb30f9c6d424bddce242da24b906fa847836c17bfb0115"
+            "url": "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.2.0/twilight-v0.2.0-windows-msvc-x86_64.zip",
+            "hash": "e465b680e7e3a426d26ba434444c4b33a17fec648cbb6931c53e5951eb6b1aeb"
         }
     }
 }
